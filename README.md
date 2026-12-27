@@ -1,4 +1,4 @@
-# BersihKu Laundry Management System
+# BersihKu Laundry Management System (Dec 2026)
 
 A Java Swing desktop application built for my **Object-Oriented Programming (ITWD2054)** assignment at UNITAR International University.
 
